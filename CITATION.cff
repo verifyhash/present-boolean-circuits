@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use these PRESENT Boolean circuits, please cite this release."
+title: "PRESENT Boolean Circuits: PRESENT-80 (9,426 Gates, 2,108 ANDs, GD=126), PRESENT-128 (9,860 Gates, 2,232 ANDs) & 4-Bit S-Box / InvS-Box"
+version: "1.0.0"
+date-released: "2026-12-12"
+authors:
+  - name: "VerifyHash"
+license: "MIT"
+repository-code: "https://github.com/verifyhash/present-boolean-circuits"

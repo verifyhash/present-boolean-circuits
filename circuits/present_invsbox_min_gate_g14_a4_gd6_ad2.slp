@@ -1,0 +1,30 @@
+# VerifyHash Boolean Circuit (present_invsbox_min_gate)
+# Specification: PRESENT 4-bit Inverse S-box (Bogdanov et al. CHES 2007; ISO/IEC 29192-2)
+# Smallest pure {AND,XOR,XNOR} PRESENT InvS-box (14 gates, 4 ANDs, GD=6, AD=2, 0 NOT)
+# Bit order: LSB-first 4-bit nibble x1..x4 (bit 0..3) -> y1..y4 (bit 0..3)
+# Tally: 4 inputs, 4 outputs, 14 gates, 4 AND, 5 XOR, 5 XNOR, 0 NOT
+# Depth(Gate): 6; Depth(AND): 2
+
+begin circuit present_invsbox_min_gate
+
+Inputs: x1:x4
+Outputs: y1:y4
+Internal: t1:t10
+GateSyntax: OP OUT IN1 IN2
+begin SLP
+XOR t1 x1 x3
+XOR t2 x2 x4
+AND t3 x2 x4
+AND t4 t1 t2
+XNOR t5 x1 t2
+XNOR t6 x4 t4
+XOR t7 x3 t3
+XOR t8 t5 t6
+AND t9 t5 t6
+AND t10 t7 t8
+XNOR y1 t1 t3
+XNOR y2 t5 t10
+XOR y3 t6 t10
+XNOR y4 t7 t9
+end SLP
+end circuit

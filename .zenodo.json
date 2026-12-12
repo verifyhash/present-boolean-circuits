@@ -1,0 +1,28 @@
+{
+  "title": "PRESENT Boolean Circuits: PRESENT-80 (9,426 Gates, 2,108 ANDs, GD=126), PRESENT-128 (9,860 Gates, 2,232 ANDs) & 4-Bit S-Box / InvS-Box",
+  "upload_type": "software",
+  "description": "Eighteen verified zero-NOT {AND, XOR, XNOR} straight-line Boolean circuits for the ISO/IEC 29192-2 PRESENT lightweight block cipher family (PRESENT-80 and PRESENT-128 encryption and decryption, plus standalone 4-bit S-box and Inverse S-box). Highlights: PRESENT-80 Encrypt 9,426 gates (2,108 ANDs, GD=188, AD=62) through 9,924g (2,108A, GD=157) down to GD=126 (11,414g, 3,102A, AD=62); PRESENT-80 Decrypt 9,426g (2,108A) -> GD=133; PRESENT-128 Encrypt 9,860g (2,232A) -> GD=126; PRESENT-128 Decrypt 9,860g (2,232A) -> GD=141; standalone S-box 14g/4A -> GD=4 (18g/6A) and InvS-box 14g/4A -> GD=4 (21g/7A). All 18 circuits use 0 NOT gates, 0 OR/NOR/NAND gates, 0 constant-1 wires, and 0 dead gates, verified against official KATs, 256 random vectors, and last-gate negative mutation controls. No claim of proven global full-cipher gate-count or depth optimality is made.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash Research"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "PRESENT",
+    "PRESENT-80",
+    "PRESENT-128",
+    "ISO/IEC 29192-2",
+    "lightweight cryptography",
+    "block cipher",
+    "S-box",
+    "Boolean circuits",
+    "multiplicative complexity",
+    "AND-depth",
+    "gate depth",
+    "MPC",
+    "zero-NOT"
+  ],
+  "version": "1.0.0"
+}
